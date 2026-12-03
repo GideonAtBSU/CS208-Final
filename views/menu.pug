@@ -15,6 +15,13 @@ block content
                 +dish('Lemon Poppy Seed', 'Bright lemon glaze with poppy seed crunch', '$3.50')
                 +dish('Dulce de Leche', 'Caramel cream filled, drizzled with dulce de leche', '$3.75')
                 +dish('PB & J', 'Peanut butter glaze with raspberry jam filling', '$3.75')
+                li.menu-addon
+                    .dish
+                        .dish-flex
+                            p.menu-item="DONUT HOLES"
+                            p.menu-desc="Glazed, Chocolate, or Cinnamon Sugar"
+                            p.menu-item="Half Dozen $4.50 | Dozen $7.99"
+                        p.menu-desc="Mix and match flavors!"
         +accordion('coffee', 'Coffee', 'Locally roasted beans • Always fresh')
             ul.dish-list
                 li.dish 
@@ -32,6 +39,11 @@ block content
                 +coffee('Cappuccino', 'Equal parts espresso, steamed milk, foam', '$4.25', '$4.75', '$5.25')
                 +coffee('Mocha', 'Espresso, chocolate, steamed milk, whipped cream', '$4.75', '$5.25', '$5.75')
                 +coffee('Vanilla Chai Latte', 'Spiced chai with vanilla and steamed milk', '$4.50', '$5.00', '$5.50')
+                li.menu-addon
+                    .dish
+                        p.menu-item="ADD-ONS"
+                        p.menu-desc="Extra shot +$0.75 | Flavored syrup +$0.50 | Oat / Almond / Soy milk +$0.60"
+                        p.menu-desc="Whipped cream +$0.50 | Cold foam +$0.75"
         +accordion('other-drinks', 'Other Drinks', 'For those who don\'t love Coffee')
             ul.dish-list
                 +dish('Fresh Squeezed OJ', null, '$3.50')

@@ -1,6 +1,6 @@
 mixin dish(name, desc, price)
     li.dish
-        .dish-flex
+        .dish-flex.menu-dots
             p.menu-item= name 
             p.menu-item= price
         if desc
@@ -8,7 +8,7 @@ mixin dish(name, desc, price)
 
 mixin coffee(name, desc, sm, md, lg)
     li.dish
-        .dish-flex
+        .dish-flex.menu-dots
             p.menu-item= name 
             .coffee-sized-item
                 p= sm || '-'

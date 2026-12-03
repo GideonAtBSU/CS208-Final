@@ -1,3 +1,4 @@
+/* ========== Variables ========== */
 :root {
   --green: #10291d; /* Used the most during dark mode!!!*/
   --saffron: #F7C64A; /* Decorative foreground on dark back*/
@@ -5,50 +6,19 @@
   --gray: #807f9c; /* small details like tinsie css page breaks */
 }
 
+/* ========== Base / typography ========== */
 body {
   font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
 }
 
 .brand-name {
   font-family: 'Italianno', cursive;
 }
 
-.dish {
-  padding:0.6em;
-  margin: 0 0.5em;
-}
-
-.dish-flex {
-  display: flex;
-  align-items: center; 
-  gap:0.5em;
-  justify-content: space-between;
-  width: 100%;
-}
-
-.dish-flex > :first-child { order: 0; }
-.dish-flex > :last-child  { order: 2; }
-
-.dish-flex::after {
-  content: '';
-  order: 1;
-  flex: 1;
-  border-bottom: 2px dotted var(--gray);
-}
-
-.menu-item, .menu-title {
-  font-weight: 700;
-}
-
-.menu-desc {
-  color: var(--gray);
-  padding:2px;
-  font-size: 0.8em;
-  font-weight: normal;
-}
-
+/* ========== Accordion ========== */
 .accordion {
-  margin:1.5em;
+  margin: 1.5em;
 }
 
 .accordion-button { /*This is the button on the accordion(aka the entire header)*/
@@ -93,9 +63,61 @@ body {
   overflow: hidden;
 }
 
+/* ========== Menu: dishes ========== */
+.dish-list {
+  container-type: inline-size;
+}
+
+.dish {
+  padding: 0.6em;
+  margin: 0 0.5em;
+}
+
+.dish-flex {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* dotted leader between name and price */
+.dish-flex.menu-dots > :last-child  { order: 2; }
+
+.dish-flex.menu-dots::after {
+  content: '';
+  order: 1;
+  flex: 1;
+  border-bottom: 2px dotted var(--gray);
+}
+
+/* narrow layout: stack when .dish-list is 600px or less */
+@container (max-width: 600px) {
+  .dish-flex {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0;
+    padding: 5px;
+  }
+
+  .dish-flex.menu-dots::after { display: none; }
+}
+
+.menu-item, .menu-title {
+  font-weight: 700;
+}
+
+.menu-desc {
+  color: var(--gray);
+  padding: 2px;
+  font-size: 0.8em;
+  font-weight: normal;
+}
+
+/* ========== Menu: coffee sizes & add-ons ========== */
 .coffee-size-hd {
   color: var(--gray);
-  padding:2px;
+  padding: 2px;
   font-size: 0.8em;
   font-weight: 700;
 }
@@ -104,4 +126,9 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 4.5em);
   text-align: right;
+}
+
+.menu-addon {
+  border: 2px solid var(--gray);
+  border-radius: 15px;
 }
