@@ -4,6 +4,29 @@
   --saffron: #F7C64A; /* Decorative foreground on dark back*/
   --seasalt:#f7f7f7; /* background on light mode, text is seasalt on dark backgrounds, black text on white backgrounds */
   --gray: #807f9c; /* small details like tinsie css page breaks */
+  /* semantic colors (light mode defaults) */
+  --bg: var(--seasalt);
+  --text: #000;
+  --accent: var(--green);
+  --subtle: var(--gray);
+
+  color-scheme: light dark; /* lets the browser style scrollbars, form controls, etc. */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--green);
+    --text: var(--seasalt);
+    --accent: var(--saffron);
+    --subtle: var(--seasalt);
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 16px;
 }
 
 /* ========== Base / typography ========== */
@@ -42,8 +65,8 @@ body {
 .accordion-icon {
   width: 0.6em;
   height: 0.6em;
-  border-right: 4px solid black;
-  border-bottom: 4px solid black;
+  border-right: 4px solid var(--accent);
+  border-bottom: 4px solid var(--accent);
   transform: rotate(45deg);
   transition: transform 0.25s ease;
 }
@@ -88,7 +111,7 @@ body {
   content: '';
   order: 1;
   flex: 1;
-  border-bottom: 2px dotted var(--gray);
+  border-bottom: 2px dotted var(--subtle);
 }
 
 /* narrow layout: stack when .dish-list is 600px or less */
@@ -107,8 +130,12 @@ body {
   font-weight: 700;
 }
 
+.menu-title{
+  color: var(--accent);
+}
+
 .menu-desc {
-  color: var(--gray);
+  color: var(--subtle);
   padding: 2px;
   font-size: 0.8em;
   font-weight: normal;
@@ -116,7 +143,7 @@ body {
 
 /* ========== Menu: coffee sizes & add-ons ========== */
 .coffee-size-hd {
-  color: var(--gray);
+  color: var(--subtle);
   padding: 2px;
   font-size: 0.8em;
   font-weight: 700;
@@ -129,6 +156,6 @@ body {
 }
 
 .menu-addon {
-  border: 2px solid var(--gray);
+  border: 2px solid var(--subtle);
   border-radius: 15px;
 }
