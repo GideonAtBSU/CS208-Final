@@ -20,7 +20,7 @@ body {
 
 .dish-flex {
   display: flex;
-  align-items: baseline; 
+  align-items: center; 
   gap:0.5em;
   justify-content: space-between;
   width: 100%;
