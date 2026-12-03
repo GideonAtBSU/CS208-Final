@@ -11,5 +11,7 @@ html
     link(rel='stylesheet', href='/stylesheets/reset.css')
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
+    include mixins/header
     block content
-    //- I will be adding footer and header HEERREEE
+    include mixins/footer
+    script(src="/javascripts/icons.js", defer)
