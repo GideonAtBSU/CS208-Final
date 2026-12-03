@@ -20,9 +20,20 @@ body {
 
 .dish-flex {
   display: flex;
-  align-items: center;
+  align-items: baseline; 
+  gap:0.5em;
   justify-content: space-between;
   width: 100%;
+}
+
+.dish-flex > :first-child { order: 0; }
+.dish-flex > :last-child  { order: 2; }
+
+.dish-flex::after {
+  content: '';
+  order: 1;
+  flex: 1;
+  border-bottom: 2px dotted var(--gray);
 }
 
 .menu-item, .menu-title {
