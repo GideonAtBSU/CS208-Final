@@ -1,0 +1,19 @@
+mixin dish(name, desc, price)
+    .dish
+        .dish-flex
+            p.menu-item= name 
+            p.menu-item= price
+        if desc
+            p.menu-desc= desc
+
+mixin accordion(id, title, desc)
+  .accordion
+    h3.accordion-heading
+      button.accordion-trigger(type='button', aria-expanded='false', aria-controls=id + '-panel', id=id + '-btn')
+        span.menu-title= title
+        span.accordion-icon(aria-hidden='true')
+    .accordion-panel(id=id + '-panel', role='region', aria-labelledby=id + '-btn')
+      .accordion-inner
+        if desc
+          p.menu-desc= desc
+        block

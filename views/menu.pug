@@ -1,0 +1,8 @@
+extends layout
+include mixins/menu 
+
+block content
+    main 
+        +accordion('donuts', 'Signature Donuts', 'Handcrafted fresh every morning')
+            ul.dish-list
+                +dish('Classic Glazed', 'Our legendary original', '$2.50')
