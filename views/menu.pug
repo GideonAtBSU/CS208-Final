@@ -15,5 +15,37 @@ block content
                 +dish('Lemon Poppy Seed', 'Bright lemon glaze with poppy seed crunch', '$3.50')
                 +dish('Dulce de Leche', 'Caramel cream filled, drizzled with dulce de leche', '$3.75')
                 +dish('PB & J', 'Peanut butter glaze with raspberry jam filling', '$3.75')
+        +accordion('coffee', 'Coffee', 'Locally roasted beans • Always fresh')
+            ul.dish-list
+                li.dish 
+                    .dish-flex 
+                        p(aria-hidden="true")
+                        .coffee-sized-item
+                            p.coffee-size-hd="SM"
+                            p.coffee-size-hd="MD"
+                            p.coffee-size-hd="LG"
+                +coffee('Drip Coffee', 'House blend or single origin', '$2.25', '$2.75', '$3.25')
+                +coffee('Cold Brew', 'Slow-steeped 18 hours, smooth and bold', '$3.50', '$4.00', '$4.50')
+                +coffee('Espresso', 'Double shot pulled to order', '$3.00', null, null)
+                +coffee('Americano', 'Espresso and hot water, classic and clean', '$3.25', '$3.75', '$4.25')
+                +coffee('Latte', 'Espresso with steamed milk, choice of milk', '$4.25', '$4.75', '$5.25')
+                +coffee('Cappuccino', 'Equal parts espresso, steamed milk, foam', '$4.25', '$4.75', '$5.25')
+                +coffee('Mocha', 'Espresso, chocolate, steamed milk, whipped cream', '$4.75', '$5.25', '$5.75')
+                +coffee('Vanilla Chai Latte', 'Spiced chai with vanilla and steamed milk', '$4.50', '$5.00', '$5.50')
+        +accordion('other-drinks', 'Other Drinks', 'For those who don\'t love Coffee')
+            ul.dish-list
+                +dish('Fresh Squeezed OJ', null, '$3.50')
+                +dish('Hot Chocolate', null, '$3.75')
+                +dish('Iced Tea', 'Sweet / Unsweet', '$2.50')
+                +dish('Lemonade', null, '$2.75')
+                +dish('Milk', 'Whole, Chocolate, Strawberry', '$2.00')
+                +dish('Apple Cider', 'Seasonal', '$3.50')
+
+        +accordion('breakfast', 'Breakfast Bites', 'A quick snack to start the day')
+            ul.dish-list
+                +dish('Egg & Cheese Croissant', null, '$5.50')
+                +dish('Bacon Breakfast Sandwich', null, '$6.25')
+                +dish('Avocado Toast', null, '$5.75')
+                +dish('Yogurt Parfait', null, '$4.50')
 
     script(src='/javascripts/accordion.js', defer)
