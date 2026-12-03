@@ -1,4 +1,4 @@
-document.querySelectorAll('.accordion-trigger').forEach((btn) => {
+document.querySelectorAll('.accordion-button').forEach((btn) => {
   btn.addEventListener('click', () => {
     const expanded = btn.getAttribute('aria-expanded') === 'true';
     const panel = document.getElementById(btn.getAttribute('aria-controls'));

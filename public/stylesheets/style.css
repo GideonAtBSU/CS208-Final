@@ -12,3 +12,64 @@ body {
 .brand-name {
   font-family: 'Italianno', cursive;
 }
+
+.dish-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%
+}
+
+.menu-item, .menu-title {
+  font-weight: 700;
+}
+
+.menu-desc {
+  color: var(--gray);
+  padding:2px;
+  font-size: 0.8em;
+  font-weight: normal;
+}
+
+.accordion-button { /*This is the button on the accordion(aka the entire header)*/
+  width: 100%;
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  font-size: 1.2em;
+}
+
+.accordion-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+
+.accordion-icon {
+  width: 0.6em;
+  height: 0.6em;
+  border-right: 4px solid black;
+  border-bottom: 4px solid black;
+  transform: rotate(45deg);
+  transition: transform 0.25s ease;
+}
+.accordion-trigger[aria-expanded='true'] .accordion-icon {
+  transform: rotate(-135deg);
+}
+
+.accordion-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.accordion-panel.open {
+  grid-template-rows: 1fr;
+}
+.accordion-inner {
+  overflow: hidden;
+}

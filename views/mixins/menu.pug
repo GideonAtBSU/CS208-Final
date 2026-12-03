@@ -9,11 +9,12 @@ mixin dish(name, desc, price)
 mixin accordion(id, title, desc)
   .accordion
     h3.accordion-heading
-      button.accordion-trigger(type='button', aria-expanded='false', aria-controls=id + '-panel', id=id + '-btn')
-        span.menu-title= title
-        span.accordion-icon(aria-hidden='true')
+      button.accordion-button(type='button', aria-expanded='false', aria-controls=id + '-panel', id=id + '-btn')
+        .accordion-flex
+            span.menu-title= title
+            span.accordion-icon(aria-hidden='true')
+        if desc
+            p.menu-desc= desc
     .accordion-panel(id=id + '-panel', role='region', aria-labelledby=id + '-btn')
       .accordion-inner
-        if desc
-          p.menu-desc= desc
         block
