@@ -1,3 +1,10 @@
+:root {
+  --green: #10291d; /* Used the most during dark mode!!!*/
+  --saffron: #F7C64A; /* Decorative foreground on dark back*/
+  --seasalt:#f7f7f7; /* background on light mode, text is seasalt on dark backgrounds, black text on white backgrounds */
+  --gray: #807f9c; /* small details like tinsie css page breaks */
+}
+
 body {
   font-family: 'Montserrat', sans-serif;
 }
