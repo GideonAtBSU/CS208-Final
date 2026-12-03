@@ -1,15 +1,17 @@
 mixin navLink(href, label)
-  li: a(href=href)= label
+  li.header-li: a(href=href)= label
 
 header.site-header
   a.logo-link(href='/')
-    img.logo(src='/images/icons/logo-dark.png', alt='Downtown Donuts, since 1992')
+    img.icon.header-logo(src='/images/icons/logo-light.png', data-icon='/images/icons/logo', alt='Downtown Donuts, since 1992')
 
-  button.nav-toggle(type='button', aria-expanded='false', aria-controls='site-nav', aria-label='Toggle menu')
-    span.nav-toggle-icon(aria-hidden='true')
+  button.nav-toggle.toggle-font-fix(type='button', aria-expanded='false', aria-controls='site-nav', aria-label='Toggle menu')!= '&#9776;'
 
   nav#site-nav.site-nav(aria-label='Main')
-    ul
+    ul.header-ul
+      li
+        button.nav-toggle.header-li(type='button', aria-expanded='false', aria-controls='site-nav', aria-label='Toggle menu')!= '&#x2715;'
+
       +navLink('/', 'Home')
       +navLink('/menu', 'Menu')
       +navLink('/about', 'About Us')
