@@ -325,7 +325,7 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
 .hero .button-row { justify-content: center; }
 
 /* Light sections: highlights, story */
-.highlights, .story { background: var(--seasalt); color: #000; }
+.highlights, .story { background: var(--bg); color: var(--text); }
 
 .card-grid {
   display: grid;
@@ -343,7 +343,7 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
   aspect-ratio: 4 / 3;
 }
 
-.text-link { color: #000; font-weight: 700; }
+.text-link { color: var(--text); font-weight: 700; }
 
 /* Two-column sections */
 .split {
@@ -393,11 +393,11 @@ button.btn { font: inherit; font-weight: 700; cursor: pointer; }
 .form-status.success { color: var(--green); }
 .form-status.error { color: #a4161a; }
 
-.comments { background: var(--seasalt); color: #000; border-top: 2px solid var(--saffron); }
+.comments { background: var(--bg); color: var(--text); border-top: 2px solid var(--saffron); }
 .list-status { margin-top: 1rem; }
 
 .comment-list { list-style: none; padding: 0; display: grid; gap: 1.25rem; margin-top: 1.5rem; }
-.comment-card { border: 2px solid var(--green); border-radius: 0.75rem; padding: 1.25rem; }
+.comment-card { border: 2px solid var(--accent); border-radius: 0.75rem; padding: 1.25rem; }
 .comment-card header {
   display: flex;
   flex-wrap: wrap;
