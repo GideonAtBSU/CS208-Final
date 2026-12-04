@@ -1,33 +1,30 @@
-const toggle = document.querySelectorAll('.nav-toggle');
+const toggles = document.querySelectorAll('.nav-toggle');
 const nav = document.getElementById('site-nav');
 
-if (toggle && nav) {
-    function setOpen(btn, open) {
-        btn.setAttribute('aria-expanded', String(open));
-        nav.classList.toggle('open', open);
-    }
+if (toggles.length && nav) {
+  function setOpen(open) {
+    nav.classList.toggle('open', open);
+    toggles.forEach((btn) => btn.setAttribute('aria-expanded', String(open)));
+  }
 
-    toggle.forEach((btn) => {
-        btn.addEventListener('click', () => {
-            setOpen(btn, btn.getAttribute('aria-expanded') !== 'true');
-        });
+  toggles.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      setOpen(!nav.classList.contains('open'));
     });
+  });
 
-    // Escape closes the menu and returns focus to the button
-    document.addEventListener('keydown', (e) => {
+  document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && nav.classList.contains('open')) {
-        setOpen(false);
-        toggle.focus();
+      setOpen(false);
+      toggles[0].focus();
     }
-    });
+  });
 
-    // Close after choosing a link
-    nav.addEventListener('click', (e) => {
-        if (e.target.closest('a')) setOpen(false);
-    });
+  nav.addEventListener('click', (e) => {
+    if (e.target.closest('a')) setOpen(false);
+  });
 
-    // Reset if the window grows past the mobile breakpoint
-    window.matchMedia('(width > 768px)').addEventListener('change', (e) => {
-        if (e.matches) setOpen(false);
-    });
+  window.matchMedia('(width > 768px)').addEventListener('change', (e) => {
+    if (e.matches) setOpen(false);
+  });
 }

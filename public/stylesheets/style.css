@@ -22,6 +22,8 @@
   }
 }
 
+/* ========== Base / typography ========== */
+
 body {
   background: var(--bg);
   color: var(--text);
@@ -29,10 +31,18 @@ body {
   font-size: 16px;
 }
 
-/* ========== Base / typography ========== */
-
 .brand-name {
   font-family: 'Italianno', cursive;
+}
+
+.content{
+  margin: 0 5em;
+}
+
+@media (width <= 820px) {
+  .content{
+    margin: 0 1em;
+  }
 }
 
 /* ========== Accordion ========== */
@@ -59,8 +69,10 @@ body {
 }
 
 .accordion-icon {
-  width: 0.6em;
-  height: 0.6em;
+  box-sizing: border-box;
+  width: 0.8em;
+  height: 0.8em;
+  margin: 0.2em;
   border-right: 4px solid var(--accent);
   border-bottom: 4px solid var(--accent);
   transform: rotate(45deg);

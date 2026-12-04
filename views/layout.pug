@@ -12,7 +12,8 @@ html
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
     include mixins/header
-    block content
+    .content
+      block content
     include mixins/footer
     script(src="/javascripts/icons.js", defer)
     script(src='/javascripts/nav.js', defer)
