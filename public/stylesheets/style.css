@@ -74,7 +74,7 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
 .btn-primary { background: var(--saffron); color: var(--green); }
 .btn-secondary { background: transparent; color: var(--seasalt); }
 .btn-secondary:hover { background: rgba(247, 247, 247, 0.12); }
-.btn-secondary-dark { background: transparent; color: var(--seasalt); border-color: var(--saffron); }
+.btn-secondary-dark { background: var(--green); color: var(--seasalt); border-color: var(--saffron); }
 
 .btn:focus-visible, .text-link:focus-visible {
   outline: 3px solid var(--seasalt);
@@ -169,6 +169,11 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
   }
 
   .dish-flex.menu-dots::after { display: none; }
+}
+
+
+.menu{
+  min-height: 70dvh;
 }
 
 .menu-item, .menu-title {
@@ -301,7 +306,7 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
 }
 
 /* ======= Index Page ====== */
-.hero, .order, .visit {
+.hero{
   background: var(--green);
   color: var(--seasalt);
 }
