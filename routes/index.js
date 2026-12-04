@@ -22,6 +22,14 @@ router.get('/menu', function(req, res, next){
   res.render('menu');
 });
 
+router.get('/about', function(req, res, next){
+  res.render('about');
+});
+
+router.get('/comments', function(req, res, next){
+  res.render('comments');
+});
+
 // I will be using these functions for posting so I am temporarily keeping them. :)
 // router.post('/create', function (req, res, next) {
 //     const { task } = req.body;
