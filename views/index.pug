@@ -1,23 +1,44 @@
 extends layout
 
 block content
-  h1= title
-  p Welcome to #{title}
-  ol
-  //- each val in todos
-  //-   li
-  //-     span= val.task + ' - '
-  //-     if val.completed > 0
-  //-       span Completed
-  //-     else
-  //-       span Not Completed
-  //-     form(method='POST' action='/delete')
-  //-       input(type='hidden', name='id', value=val.id)
-  //-       button(type='submit') Delete
+  main
+    //- Hero
+    section.hero(aria-labelledby='hero-title')
+      .section-inner
+        p.eyebrow Family-owned since 1992
+        h1#hero-title.hero-title
+          span.brand-name Downtown Donuts
+        p.lead Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        .button-row
+          a.btn.btn-primary(href='/menu') Click to see our menu
+          a.btn.btn-secondary(href='#order') Order online
 
-  //- hr
-  //- h2 Add a new task
-  //- form(method='POST' action='/create')
-  //-   label(for='task') Task:
-  //-   input(type='text', name='task', id='task', required)
-  //-   button(type='submit') Create Task
+    //- Highlights
+    section.highlights(aria-labelledby='highlights-title')
+      .section-inner
+        h2#highlights-title Fresh every morning
+        .card-grid
+          article.card
+            .card-image(aria-hidden='true')
+            h3 Signature Donuts
+            p Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            a.text-link(href='/menu') Browse donuts
+          article.card
+            .card-image(aria-hidden='true')
+            h3 Locally Roasted Coffee
+            p Ut enim ad minim veniam, quis nostrud exercitation ullamco.
+            a.text-link(href='/menu') See the drinks
+          article.card
+            .card-image(aria-hidden='true')
+            h3 Breakfast Bites
+            p Duis aute irure dolor in reprehenderit in voluptate velit.
+            a.text-link(href='/menu') View breakfast
+
+    //- Story teaser
+    section.story(aria-labelledby='story-title')
+      .section-inner.split
+        .story-image(aria-hidden='true')
+        .story-text
+          h2#story-title Our story
+          p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+          a.btn.btn-primary(href='/about') Read our story
