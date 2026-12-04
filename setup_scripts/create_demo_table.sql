@@ -1,4 +1,3 @@
-sql
 USE cs208demo;
 
 CREATE TABLE IF NOT EXISTS comments (
