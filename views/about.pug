@@ -1,3 +1,26 @@
 extends layout
 
 block content
+    section.hero(aria-labelledby='hero-title')
+      .section-inner
+        h1#hero-title.hero-title
+          span.brand-name About Us
+        p.lead Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+    section.story(aria-labelledby='story-title')
+      .section-inner.split
+        .story-image(aria-hidden='true')
+        .story-text
+          h2#story-title How we began
+          p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    section.story(aria-labelledby='story-title')
+      .section-inner.split
+        .story-text
+          h2#story-title Our Dedication to Quality
+          p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        .story-image(aria-hidden='true')
+    section.story(aria-labelledby='story-title')
+      .section-inner.split
+        .story-image(aria-hidden='true')
+        .story-text
+          h2#story-title Why Downtown?
+          p Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

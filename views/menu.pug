@@ -3,6 +3,11 @@ include mixins/menu
 
 block content
     main.menu
+        section.hero(aria-labelledby='hero-title')
+            .section-inner
+                h1#hero-title.hero-title
+                    span.brand-name Our Menu
+                p.lead Some are classics, some put a spin on tradition, and every one is made fresh daily with love.
         +accordion('donuts', 'Signature Donuts', 'Handcrafted fresh every morning')
             ul.dish-list
                 +dish('Classic Glazed', 'Our legendary original - light, fluffy, and perfectly glazed', '$2.50')
