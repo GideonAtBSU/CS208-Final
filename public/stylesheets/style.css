@@ -361,3 +361,54 @@ section p { line-height: 1.6; margin-bottom: 1rem; }
   .split { grid-template-columns: 1fr 1fr; }
   .hero-title { font-size: 6.5rem; }
 }
+
+/* ======= Comments Page ====== */
+[hidden] { display: none !important; } /* .btn sets display, which would override the hidden attribute */
+
+button.btn { font: inherit; font-weight: 700; cursor: pointer; }
+.btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+.comment-form { max-width: 40rem; display: grid; gap: 1.25rem; margin-top: 1rem; }
+.field { display: grid; gap: 0.4rem; }
+.field label { font-weight: 700; }
+
+.field input,
+.field textarea {
+  font: inherit;
+  padding: 0.75em 1em;
+  border: 2px solid var(--green);
+  border-radius: 0.75rem;
+  background: var(--seasalt);
+  color: #000;
+}
+.field textarea { min-height: 8rem; resize: vertical; }
+.field input:focus-visible,
+.field textarea:focus-visible { outline: 3px solid var(--saffron); outline-offset: 2px; }
+.field [aria-invalid='true'] { border-color: #a4161a; }
+
+.field-error { color: #a4161a; font-size: 0.9rem; min-height: 1.2em; margin: 0; }
+.char-count { text-align: right; font-size: 0.85rem; margin: 0; }
+
+.form-status { font-weight: 700; margin: 0; min-height: 1.5em; }
+.form-status.success { color: var(--green); }
+.form-status.error { color: #a4161a; }
+
+.comments { background: var(--seasalt); color: #000; border-top: 2px solid var(--saffron); }
+.list-status { margin-top: 1rem; }
+
+.comment-list { list-style: none; padding: 0; display: grid; gap: 1.25rem; margin-top: 1.5rem; }
+.comment-card { border: 2px solid var(--green); border-radius: 0.75rem; padding: 1.25rem; }
+.comment-card header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
+  margin-bottom: 0.5rem;
+}
+.comment-name { font-size: 1.1rem; overflow-wrap: anywhere; }
+.comment-card time { font-size: 0.85rem; }
+.comment-body { white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 0; }
+
+.pagination { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem; margin-top: 2rem; }
+.pagination p { margin: 0; }
